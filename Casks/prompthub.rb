@@ -1,13 +1,13 @@
 cask "prompthub" do
-  version "0.6.1"
+  version "0.6.2"
 
   on_arm do
-    sha256 "beef77676a80108944bcce668e299d089d88343ccc407a0d5536463663213b7f"
+    sha256 "af8caaec0f1494102cb56de03e68931e6045e52bcafd10463dd271d38073e8cb"
     url "https://github.com/legeling/PromptHub/releases/download/v#{version}/PromptHub-#{version}-arm64.dmg"
   end
 
   on_intel do
-    sha256 "4d21ea68ef99b1ec0ce348181f58db3cb3bd8c3b18fb3dd2bc39501fa18e1284"
+    sha256 "3303f70166e0157c4cff63ab4f9a44acf0426e663640124b1725621a1a3611e5"
     url "https://github.com/legeling/PromptHub/releases/download/v#{version}/PromptHub-#{version}-x64.dmg"
   end
 
